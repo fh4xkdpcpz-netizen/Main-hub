@@ -1,0 +1,13 @@
+{
+  "exchange": {
+    "name": "binance",
+    "sandbox_mode": true,
+    "api_key": "YOUR_API_KEY",
+    "api_secret": "YOUR_API_SECRET"
+  },
+  "trading_pairs": ["BTC/USDT", "ETH/USDT"],
+  "analysis": {
+    "resistance_sensitivity": 0.02,
+    "volume_multiplier": 1.5
+  }
+}
